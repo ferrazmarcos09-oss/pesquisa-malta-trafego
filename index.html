@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercado de tráfego em Malta</title>
+<meta name="claude:search" content="Relatório de pesquisa sobre o mercado de tráfego pago em Malta: custo do leilão da Meta, custo por lead por nicho, quanto as agências cobram por gestão de anúncios, sites e agentes de IA, e anúncios ativos na biblioteca de anúncios com tempo no ar. Página escura com faixas, barras de preço e tabelas de fontes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1210);--panel:light-dark(#ffffff,#141c19);--ink:light-dark(#0c1210,#e9f1ee);--mute:light-dark(#4b5a55,#9fb1aa);--line:light-dark(#d5ddda,#24302c);--mint:#3ee8b5;--mintd:light-dark(#0a8a63,#3ee8b5);--red:#cf142b;--hero:#0c1210}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.w{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:20px;line-height:1.2}
+p{max-width:70ch;margin:0 0 1em}
+a{color:var(--mintd)}
+.mute{color:var(--mute)}.small{font-size:14px}
+.scroll{overflow-x:auto}
+/* hero */
+.hero{background:var(--hero);color:#e9f1ee}
+.hero a{color:var(--mint)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lead{font-size:18px;color:#c4d4ce}
+.flag{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:#fff;margin-bottom:14px}
+.flag i{display:inline-block;width:22px;height:15px;background:linear-gradient(90deg,#fff 50%,var(--red) 50%);border-radius:2px}
+.ladder{background:#141c19;border:1px solid #24302c;border-radius:14px;padding:clamp(16px,2.5vw,28px)}
+.ladder h3{color:#fff;margin-bottom:4px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;margin:12px 0}
+.row b{font-weight:500;font-size:15px}
+.bar{position:relative;height:30px;background:#1f2a26;border-radius:6px}
+.bar span{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--mint);display:flex;align-items:center;justify-content:flex-end;padding:0 8px;color:#06251b;font-weight:700;font-size:13px;white-space:nowrap}
+.bar span.r{background:var(--red);color:#fff}
+.axis{display:flex;justify-content:space-between;color:#8fa39b;font-size:13px;margin-left:calc(9.5em + 12px)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#24302c;border-top:1px solid #24302c;margin-top:clamp(24px,4vw,48px)}
+.kpis div{background:var(--hero);padding:18px 14px 4px 0}
+.kpis strong{display:block;font-size:clamp(24px,3vw,34px);color:var(--mint);line-height:1.1}
+.kpis span{font-size:14px;color:#a9bbb4}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--panel);border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--line)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+/* sections */
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.alt .card{background:var(--bg)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;font-size:14px;color:var(--mute)}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.big{font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--mintd);line-height:1}
+.note{border-left:3px solid var(--red);padding:4px 0 4px 14px;color:var(--mute);font-size:15px;max-width:80ch}
+.niches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.niches .card h3{display:flex;justify-content:space-between;gap:8px}
+.tag{font-size:13px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--mint);color:#06251b;white-space:nowrap;align-self:flex-start}
+.tag.r{background:var(--red);color:#fff}.tag.g{background:var(--line);color:var(--ink)}
+.prices .row{grid-template-columns:13em minmax(0,1fr)}
+.prices .bar{background:var(--line)}
+.prices .axis{margin-left:calc(13em + 12px);color:var(--mute)}
+.ads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ad{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:6px}
+.ad .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.ad .age{font-weight:800;font-size:20px;color:var(--mintd);white-space:nowrap}
+.ad .old{color:var(--red)}
+.ad p{margin:0;font-size:15px}
+.ad .opp{font-size:15px;color:var(--ink);background:var(--bg);border-radius:8px;padding:8px 10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.filters button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters button:focus-visible{outline:2px solid var(--mintd);outline-offset:2px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps div{border-top:4px solid var(--mintd);padding-top:12px}
+.src{columns:2;column-gap:32px;font-size:15px;padding-left:18px}
+.src li{break-inside:avoid;margin-bottom:6px}
+footer{background:var(--hero);color:#a9bbb4;font-size:14px}
+@media(max-width:900px){.hgrid,.two{grid-template-columns:minmax(0,1fr)}.niches,.ads{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.src{columns:1}}
+@media(max-width:600px){.row,.prices .row{grid-template-columns:minmax(0,1fr);gap:4px}.axis,.prices .axis{margin-left:0}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="w">
+  <div class="hgrid">
+   <div>
+    <div class="flag"><i></i> Malta · levantamento de 15/12/2026</div>
+    <h1>Leilão barato, serviço cobrado em euro</h1>
+    <p class="lead">Em Malta o anúncio custa pouco (mercado pequeno, poucos anunciantes), mas uma agência cobra de €800 a €2.500 por mês só para gerir tráfego. Os anúncios que rodam lá são, em boa parte, fracos e antigos. Para quem entrega o que a Vitality entrega, a conta fecha.</p>
+    <p class="mute small" style="color:#8fa39b">Números de custo vêm principalmente de agências locais (marketing delas mesmas) e não de estudo neutro. Onde as fontes discordam, o relatório mostra as duas.</p>
+   </div>
+   <div class="ladder" aria-label="Comparação entre custo do anúncio e preço do serviço">
+    <h3>O que custa o anúncio × o que se cobra pelo serviço</h3>
+    <p class="small" style="color:#a9bbb4;margin:0 0 6px">Euros por mês, faixa típica em Malta</p>
+    <div id="hbars"></div>
+    <div class="axis"><span>€0</span><span>€2.500</span><span>€5.000</span></div>
+   </div>
+  </div>
+  <div class="kpis">
+   <div><strong>€1,50–12</strong><span>CPM Meta em Malta (varia por fonte)</span></div>
+   <div><strong>€5–15</strong><span>custo por lead B2C local</span></div>
+   <div><strong>€1.249+</strong><span>gestão de Meta Ads/mês, preço de tabela</span></div>
+   <div><strong>€149–8.000</strong><span>agente de IA: assinatura até projeto sob medida</span></div>
+  </div>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Seções">
+ <a href="#leilao">Leilão Meta</a><a href="#nichos">Nichos fortes</a><a href="#custos">Custo por nicho</a><a href="#precos">Quanto cobram</a><a href="#biblioteca">Biblioteca de anúncios</a><a href="#concorrentes">Concorrentes e criadores</a><a href="#plano">Como entrar</a><a href="#fontes">Fontes</a>
+</nav>
+
+<section class="band" id="leilao">
+ <div class="w">
+  <h2>O leilão da Meta em Malta é barato porque o mercado é minúsculo</h2>
+  <div class="two">
+   <div>
+    <p>Malta tem cerca de 550 mil habitantes, boa parte estrangeiros. Público pequeno e poucos anunciantes por setor (de 3 a 5 empresas anunciando em cada nicho, segundo a Oarc Digital) puxam o CPM para baixo da média global, que fica em torno de US$ 8–12.</p>
+    <p>O outro lado: <b>o público satura rápido</b>. A frequência sobe em poucas semanas, públicos semelhantes (lookalike) rendem pouco, e o criativo cansa antes do que no Brasil. Quem roda criativo novo toda semana ganha; quem deixa o mesmo anúncio meses no ar (o que é comum lá, ver a biblioteca abaixo) paga caro sem perceber.</p>
+    <p>No 4º trimestre o CPM sobe de 30% a 60% (Black Friday e Natal). Em janeiro cai.</p>
+    <p class="note">A Bullshark, agência local, divulga em anúncio ativo um caso com CPC de €0,06 e CPM abaixo de €2. A Growth Bully cita CPMs de €1,50–5 para serviço local, restaurante e varejo. Já a Oarc Digital dá €4–12 de CPM. Para efeito de proposta, use €3–6 e valide com um teste.</p>
+   </div>
+   <div class="card">
+    <h3>Custo de mídia em Malta, por canal</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Canal</th><th>CPC</th><th>CPM</th><th>Verba mensal realista</th></tr></thead>
+     <tbody>
+      <tr><td>Facebook / Instagram</td><td class="n">€0,20–0,90</td><td class="n">€4–12</td><td class="n">€300–1.500</td></tr>
+      <tr><td>Meta, serviço local e varejo</td><td></td><td class="n">€1,50–5</td><td class="n">€300–800</td></tr>
+      <tr><td>Google Search</td><td class="n">€0,80–3,50</td><td></td><td class="n">€500–2.000</td></tr>
+      <tr><td>Google Display</td><td class="n">€0,10–0,40</td><td class="n">€1,50–4</td><td class="n">€200–800</td></tr>
+     </tbody>
+    </table></div>
+    <p class="small mute" style="margin-top:10px">Fontes: Oarc Digital (2026) e Growth Bully/Stephen Ellul (2026). Verbas mínimas sugeridas pela Growth Bully: e-commerce €800–2.000; geração de lead B2C €1.000–2.500; B2B €1.500–4.000.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="nichos">
+ <div class="w">
+  <h2>Os nichos que mais anunciam, e por quê</h2>
+  <p>Pela biblioteca de anúncios (ativos em Malta, ordenados por impressões) e pela estrutura da economia: turismo é o maior peso no PIB, iGaming responde por 8–12% do PIB, e há falta de mão de obra, o que gera muito anúncio de vaga.</p>
+  <div class="niches" id="niches"></div>
+ </div>
+</section>
+
+<section class="band" id="custos">
+ <div class="w">
+  <h2>Custo por lead e por venda: B2C local sai entre €5 e €15</h2>
+  <div class="two">
+   <div class="card">
+    <h3>Por nicho (referência global usada pelas agências de Malta)</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Nicho</th><th>CPC</th><th>Custo por aquisição</th><th>ROAS típico</th></tr></thead>
+     <tbody id="niche-cost"></tbody>
+    </table></div>
+    <p class="small mute" style="margin-top:10px">Valores em US$, tabela da Growth Bully (2026). A própria fonte diz que não são números exclusivos de Malta.</p>
+   </div>
+   <div>
+    <div class="card" style="margin-bottom:16px">
+     <h3>Números de Malta</h3>
+     <div class="scroll"><table class="stack">
+      <thead><tr><th>O que</th><th>Valor</th><th>Fonte</th></tr></thead>
+      <tbody>
+       <tr><td>Custo por lead B2C</td><td class="n">€5–15</td><td>Growth Bully</td></tr>
+       <tr><td>Custo por lead B2B (jurídico, finanças, seguros)</td><td class="n">€20–50</td><td>Growth Bully</td></tr>
+       <tr><td>Lead de energia solar e água, caso real (3.268 leads)</td><td class="n">€6,02</td><td>Growth Bully, caso Bajada</td></tr>
+       <tr><td>Venda online, caso real (1.840 vendas)</td><td class="n">€2,79</td><td>Growth Bully, caso Liquigas</td></tr>
+       <tr><td>ROAS de controle de pragas, 14 semanas</td><td class="n">8x</td><td>Growth Bully, caso The Exterminator</td></tr>
+      </tbody>
+     </table></div>
+    </div>
+    <div class="card">
+     <h3>Custo por mensagem (WhatsApp/Direct)</h3>
+     <p>Nenhuma fonte pública traz esse número para Malta. Estimativa nossa a partir do CPM:</p>
+     <div class="big">€1–5</div>
+     <p class="small mute" style="margin-top:8px">Conta: CPM de €3–6, CTR de 1–2% e 20–40% dos cliques virando conversa. É uma estimativa, não um dado: um teste de €300 em 2 semanas confirma. Como base, a média global de custo por lead do WordStream é US$ 27,66, de US$ 3,16 (restaurante) a US$ 76,71 (dentista).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="precos">
+ <div class="w">
+  <h2>Quanto as empresas de Malta cobram</h2>
+  <p>A verba de anúncio é sempre cobrada à parte. Abaixo de €500/mês por serviço completo, as próprias agências locais dizem que é trabalho júnior ou de meio período.</p>
+  <div class="two">
+   <div class="prices">
+    <h3>Faixas por serviço (€)</h3>
+    <div id="pbars"></div>
+    <div class="axis"><span>€0</span><span>€5.000</span><span>€10.000</span></div>
+   </div>
+   <div class="card">
+    <h3>Preços de tabela publicados</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Empresa</th><th>Serviço</th><th>Preço</th></tr></thead>
+     <tbody id="ptable"></tbody>
+    </table></div>
+   </div>
+  </div>
+  <p class="note" style="margin-top:24px">Para comparar com o poder de compra: salário mínimo de €961/mês em 2025 (cerca de €994 em 2026) e salário médio perto de €2.100/mês. Uma gestão de €1.500/mês é bastante dinheiro para uma pequena empresa local, então a venda precisa vir com prova de resultado.</p>
+ </div>
+</section>
+
+<section class="band" id="biblioteca">
+ <div class="w">
+  <h2>Biblioteca de anúncios: muita coisa rodando há anos sem mudar</h2>
+  <p>Busca por anúncios ativos em Malta, ordenados por impressões. Anúncio no ar há muito tempo, ou com várias versões, costuma indicar que dá retorno. Mas em Malta muita conta simplesmente esquece o anúncio ligado: há um curso que terminou em fevereiro de 2025 e continua sendo anunciado. Cada card leva o link direto para o anúncio.</p>
+  <div class="filters" role="group" aria-label="Filtrar anúncios">
+   <button id="f-all" data-f="all" aria-pressed="true">Todos</button>
+   <button id="f-saude" data-f="saude" aria-pressed="false">Saúde e academia</button>
+   <button id="f-imovel" data-f="imovel" aria-pressed="false">Imóveis e casa</button>
+   <button id="f-varejo" data-f="varejo" aria-pressed="false">Varejo e turismo</button>
+   <button id="f-antigo" data-f="antigo" aria-pressed="false">No ar há mais de 1 ano</button>
+  </div>
+  <div class="ads" id="ads"></div>
+  <p class="small mute" style="margin-top:16px">Tempo no ar contado até 15/12/2026. O alcance de cada anúncio (dado da Transparência da UE) aparece em "Ver detalhes" dentro da biblioteca. Buscas feitas: "malta" (~11.000 resultados), "gym malta" (~130), "clinic malta" (~190), "property malta" (~430), "marketing agency malta" (~3).</p>
+ </div>
+</section>
+
+<section class="band alt" id="concorrentes">
+ <div class="w">
+  <h2>Concorrentes e criadores: quase nenhuma agência anuncia</h2>
+  <div class="two">
+   <div>
+    <p>A busca "marketing agency malta" na biblioteca trouxe só <b>3 anúncios ativos</b>, dois deles da Bullshark. As agências vendem por SEO e indicação: a Growth Bully (Stephen Ellul) publica guias de preço e de custo, a Malta Digital põe tabela de preço no site, e a Oarc Digital faz conteúdo educativo. Ninguém está ocupando o espaço de anúncio para dono de academia ou clínica.</p>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Quem</th><th>Como se posiciona</th></tr></thead>
+     <tbody id="comp"></tbody>
+    </table></div>
+   </div>
+   <div class="card">
+    <h3>Influenciadores, fóruns e X</h3>
+    <p>Não achamos criador de conteúdo de Malta com público relevante falando de tráfego pago. Os nomes que mais aparecem são agências produzindo conteúdo (Growth Bully é a mais forte em SEO).</p>
+    <p>No Collabstr aparece uma criadora que se apresenta como profissional de marketing digital, com cerca de 175 mil seguidores no Instagram e 43 mil no TikTok, mas o conteúdo é de lifestyle. O Modash lista 4.874 TikTokers com Malta na bio, a maioria de turismo e lifestyle.</p>
+    <p>Reddit (r/malta), fóruns e X: as buscas não trouxeram conversas sobre preço de agência ou custo de anúncio. Fica como lacuna. Uma busca manual em grupos de Facebook de expatriados ("Expats in Malta", "Brasileiros em Malta") vale mais do que esses canais.</p>
+    <p class="note">Oportunidade: não há referência local de "quem ensina tráfego em Malta" nas redes. Conteúdo em inglês mostrando números reais ocupa esse espaço rápido.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="plano">
+ <div class="w">
+  <h2>Como entrar: academia e clínica, com pacote fechado em euro</h2>
+  <p>Saúde é onde a Vitality já tem método, e em Malta o nicho está mal atendido: academias anunciam com post comum, clínicas pedem "learn more" sem levar para conversa, e quase ninguém usa WhatsApp com resposta automática.</p>
+  <div class="steps" id="steps"></div>
+  <div class="two" style="margin-top:28px">
+   <div class="card">
+    <h3>Oferta sugerida</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Pacote</th><th>Inclui</th><th>Preço sugerido</th></tr></thead>
+     <tbody>
+      <tr><td>Entrada</td><td>Meta Ads + relatório mensal</td><td class="n">€900–1.200/mês</td></tr>
+      <tr><td>Aquisição</td><td>Meta + Google + landing page + agente de WhatsApp com IA</td><td class="n">€1.800–2.500/mês</td></tr>
+      <tr><td>Site avulso</td><td>Site institucional até 8 páginas</td><td class="n">€2.000–3.500</td></tr>
+      <tr><td>Agente de IA avulso</td><td>Atendimento WhatsApp, triagem e agenda</td><td class="n">€1.000 setup + €200/mês</td></tr>
+     </tbody>
+    </table></div>
+    <p class="small mute" style="margin-top:10px">Proposta nossa, posicionada um pouco abaixo da Malta Digital (€1.249 / €2.449) e acima das assinaturas de IA (Opteia, €149–249), entregando mais.</p>
+   </div>
+   <div class="card">
+    <h3>Pontos para resolver antes</h3>
+    <p>Emitir nota com IVA em Malta exige empresa ou registro de autônomo lá. Vale confirmar com um contador local.</p>
+    <p>O atendimento é em inglês; o agente de IA precisa responder em inglês (e italiano, se o cliente atende turista).</p>
+    <p>Mercado pequeno satura: o plano precisa de criativo novo toda semana. Isso é diferencial, já que os concorrentes deixam o mesmo anúncio rodando por anos.</p>
+    <p>Programa do governo dá 6 meses de academia grátis para jovens. Academias usam isso como isca (a YUE já faz) e a conversão para plano pago é o serviço a vender.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="fontes">
+ <div class="w">
+  <h2>Fontes</h2>
+  <ol class="src" id="src"></ol>
+ </div>
+</section>
+
+<footer class="band"><div class="w">Vitality Marketing · pesquisa de mercado de Malta · levantamento de 15/12/2026. Custos são faixas publicadas por terceiros; o único número confiável será o do primeiro teste.</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const max1=5000;
+const hb=[['Verba de anúncio',300,1500,0],['Gestão de tráfego',800,2500,1],['Gestão multicanal',2500,5000,1],['Agente de IA/mês',149,300,1]];
+document.getElementById('hbars').innerHTML=hb.map(([l,a,b,r])=>`<div class="row"><b style="color:#e9f1ee">${l}</b><div class="bar"><span class="${r?'':'r'}" style="left:${a/max1*100}%;width:${Math.max((b-a)/max1*100,9)}%">€${a.toLocaleString('pt-BR')}–${b.toLocaleString('pt-BR')}</span></div></div>`).join('');
+
+const niches=[
+ ['Imóveis e aluguel','muito forte','~430 anúncios ativos para "property malta": corretores, administração de aluguel por temporada, reforma e impermeabilização. Muito expatriado chegando e alto giro de aluguel. Imóvel anunciado direto com preço (cobertura em Qawra, €350 mil).',''],
+ ['Turismo e experiências','muito forte','Turismo é o maior peso do PIB. Passeios de barco, aluguel de carro e scooter, hotéis, ingressos (Candlelight). Anúncios em polonês e italiano para turistas de cada país.',''],
+ ['Saúde, estética e emagrecimento','forte e mal feito','~190 anúncios para "clinic malta". Clínicas de estética "com médico", emagrecimento (Carisma), exame de sangue por WhatsApp, audição. Muito "learn more" genérico, pouca condução para conversa.',''],
+ ['Academias','pouca disputa','~130 anúncios para "gym malta", e a maioria nem é de academia. As que anunciam: YUE, Best Gyms Malta (€55/mês, 10 unidades), Marion Mizzi (€99/mês com spa). Mensalidades de €25 a €90.','g'],
+ ['Varejo e e-commerce local','forte','Eletrônicos (AtoZ com dezenas de anúncios), floriculturas com entrega, móveis e casa. Lidl, Eurospin e Temu disputam o mesmo leilão.',''],
+ ['iGaming e recrutamento','caro e fechado','iGaming é 8–12% do PIB, mas anuncia para fora e tem regras restritas. O que aparece no leilão local é vaga de emprego: spas, motoristas, contadores, call center. Falta mão de obra.','r']
+];
+document.getElementById('niches').innerHTML=niches.map(([t,g,d,c])=>`<div class="card"><h3>${t}<span class="tag ${c}">${g}</span></h3><p style="margin:0">${d}</p></div>`).join('');
+
+const nc=[['Varejo e e-commerce','$0,20–0,40','$10–15','2,5–4x'],['Educação','$0,25–0,45','$8–14','2–3,5x'],['Restaurantes','$0,15–0,35','$6–12','2–3x'],['Moda','$0,20–0,45','$12–20','2–3,5x'],['Saúde e bem-estar','$0,30–0,55','$15–25','2–3x'],['Imóveis','$0,35–0,60','$18–35','1,5–2,5x'],['Tecnologia','$0,40–0,65','$20–30','1,5–2,5x'],['Finanças e seguros','$0,45–0,80','$25–45','1,5–3x']];
+document.getElementById('niche-cost').innerHTML=nc.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?'n':''}">${c}</td>`).join('')}</tr>`).join('');
+
+const max2=10000;
+const pb=[['Gestão de redes sociais',600,1500],['Gestão de tráfego (Meta ou Google)',800,2000],['Retainer multicanal (PME)',2500,5000],['Site de pequena empresa',2490,8000],['Agente de IA sob medida',2500,8000],['Agente de IA por assinatura (mês)',149,300]];
+document.getElementById('pbars').innerHTML=pb.map(([l,a,b])=>`<div class="row"><b>${l}</b><div class="bar"><span style="left:${a/max2*100}%;width:${Math.max((b-a)/max2*100,14)}%">€${a.toLocaleString('pt-BR')}–${b.toLocaleString('pt-BR')}</span></div></div>`).join('');
+
+const pt=[['Malta Digital','Meta Ads (Growth)','€1.249/mês'],['Malta Digital','Sistema de aquisição de clientes','€2.449/mês'],['Malta Digital','Growth Partner (Meta + Google)','€3.449/mês'],['Malta Digital','Site até 8 páginas','€2.490'],['Malta Digital','Site até 15 páginas','€4.490'],['Malta Digital','Site premium','€6.490'],['Malta Digital','Suporte de site','a partir de €290/mês'],['Aces Ads','Plano Growth','€2.200/mês'],['Solveita','PPC básico (verba mínima €750)','€197/mês'],['Opteia','Agente de IA','€149–249/mês + €500–1.500 setup'],['Brainy Builds','Chatbot/agente ligado a CRM','a partir de €8.000'],['Brainy Builds','Uma automação','a partir de €2.500'],['Mercado','% da verba de anúncio','10–15%, mínimo €500–1.500'],['Freelancer','Hora de social media','€20–70/h']];
+document.getElementById('ptable').innerHTML=pt.map(r=>`<tr>${r.map((c,i)=>`<td class="${i==2?'n':''}">${c}</td>`).join('')}</tr>`).join('');
+
+const REF=new Date(2026,11,15);
+const ads=[
+ ['Prosailing Malta','2018-04-05','275909993304727','varejo','Cursos de vela e iates. Texto institucional de uma linha, botão "comprar agora".','Mais de 8 anos com o mesmo anúncio. Público já saturado: qualquer criativo novo com vídeo do curso tende a baratear o lead.'],
+ ['Car Rentals Ltd Malta','2019-09-05','431575270786876','varejo','Aluguel de carro, "reserve on-line em segundos". Link simples.','7 anos rodando. Nicho de turismo com demanda o ano todo; dá para fazer melhor com oferta por temporada.'],
+ ['R. Grech And Son','2021-09-17','901377493812219','varejo','Distribuidora de ferramentas. Anúncio de curtir página.','Objetivo de curtida há 5 anos: dinheiro gasto sem gerar contato.'],
+ ['Baron Car & Scooter Hire','2023-05-11','1367327650477301','varejo','"Welcome in Malta, you need a vehicle?" com botão de rota.','Sem preço, sem oferta, sem WhatsApp. Público turista decide rápido.'],
+ ['Institute of Financial Services','2024-09-02','1715153979221493','varejo','Curso de ESG de out/2024 a fev/2025, ainda anunciado.','Oferta vencida há quase 2 anos. Exemplo do tipo de conta que precisa de gestão.'],
+ ['Veritas Hearing Malta','2025-02-06','425878670610217','saude','Exame de audição grátis para maiores de 50, clínica em St Julian\'s. Várias versões, cadastro.','Funil escalado (vários anúncios desde 2025). Modelo validado de saúde: oferta grátis + agendamento.'],
+ ['AtoZ Electronics','2025-02-11','1271328914164814','varejo','Catálogo de notebooks, TVs e celulares, frete grátis acima de €50. Dezenas de anúncios ativos.','O maior anunciante local da busca. Varejo escalado, com catálogo.'],
+ ['Myoka Spas','2025-05-16','715202064340949','saude','Rede de spas em hotéis Marriott e Hilton, vaga de recepcionista. Várias versões.','Recrutamento como nicho: falta gente, e o anúncio de vaga roda o ano todo.'],
+ ['Blinds Malta','2025-10-18','674683902375172','imovel','Persianas, "mande mensagem ou ligue". Objetivo de mensagem.','Já usa mensagem, mas sem agente: quem responde fora do horário perde o lead.'],
+ ['People And Skin','2026-02-24','1245761006955818','saude','Estética com médicos certificados, "conheça o novo site". Várias versões.','Clínica premium mandando para site sem oferta. Vale levar para avaliação via WhatsApp.'],
+ ['Optus Malta','2026-02-27','1957144728215277','saude','Exames de sangue e hormônios em casa ou na clínica, "melhor preço", WhatsApp.','Saúde vendida por WhatsApp em Malta: o modelo que a Vitality já roda no Brasil.'],
+ ['YUE Malta','2026-08-13','1714848446301168','saude','Academia com sauna e banho de gelo, lista de benefícios de parceiros.','Junto com o anúncio dos 6 meses grátis para jovens. Falta o funil para converter o jovem em plano pago.'],
+ ['iTransport Malta','2026-08-08','829105350191703','imovel','Recolha de entulho, carrossel com botão de WhatsApp.','Serviço local com WhatsApp direto: o tipo de conta em que custo por mensagem baixo vira venda.'],
+ ['Bullshark (agência)','2026-09-15','1550305839655822','varejo','Caso de rebranding com "CPC de €0,06 e CPM abaixo de €2".','Um dos poucos concorrentes anunciando. Posicionamento genérico, sem nicho.'],
+ ['Buena Vista Holidays','2026-10-13','1577259286946677','imovel','Administração de imóvel para aluguel por temporada, "become a host".','Imóvel de temporada: dono de imóvel é público com dinheiro e pouca concorrência em anúncio.'],
+ ['Carisma Slimming','2026-10-22','1430406151802544','saude','Emagrecimento com médico, avaliação grátis e acompanhamento semanal por WhatsApp.','O anúncio mais bem feito da área de saúde: dor, prova, oferta grátis. Referência de nível.'],
+ ['Marion Mizzi Wellbeing','2026-11-07','1153188147653625','saude','Academia + spa em Mellieħa: 1 mês €99, 3 meses €199, 5 meses €299. Várias versões.','Preço no anúncio e "DM us". Mostra o ticket: €60–100 por mês por aluno.'],
+ ['Steve Camilleri Properties','2026-11-30','1951023939612561','imovel','Cobertura em Qawra por €350 mil, texto longo, botão de ligar.','Corretor autônomo anunciando imóvel a imóvel. Comissão alta paga bem uma gestão.'],
+ ['Best Gyms Malta','2026-12-02','29368049039528577','saude','Rede com 10 academias, €55/mês no plano de 6 meses.','Entrou agora no ar. Mostra que academia em Malta já disputa preço.']
+];
+const age=d=>{const s=new Date(d+'T12:00');let m=(REF.getFullYear()-s.getFullYear())*12+REF.getMonth()-s.getMonth();if(REF.getDate()<s.getDate())m--;if(m<1)return Math.round((REF-s)/864e5)+' dias';const y=Math.floor(m/12),r=m%12;return (y?y+(y>1?' anos':' ano'):'')+(y&&r?' e ':'')+(r?r+(r>1?' meses':' mês'):'')};
+const mo=d=>{const s=new Date(d+'T12:00');return (REF-s)/864e5};
+const fmt=d=>d.split('-').reverse().join('/');
+const box=document.getElementById('ads');
+const render=f=>{box.innerHTML=ads.filter(a=>f=='all'||(f=='antigo'?mo(a[1])>365:a[3]==f)).map(([n,d,id,c,t,o])=>`<article class="ad"><div class="top"><h3 style="margin:0">${esc(n)}</h3><span class="age ${mo(d)>365?'old':''}">${age(d)}</span></div><p class="mute small">No ar desde ${fmt(d)}</p><p>${esc(t)}</p><p class="opp">${esc(o)}</p><a href="https://www.facebook.com/ads/library/?id=${id}">Ver anúncio na biblioteca</a></article>`).join('')};
+render('all');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+
+const comp=[['Growth Bully / Stephen Ellul','Se diz o maior especialista em Meta Ads de Malta. Muito conteúdo de SEO com preços e casos.'],['Malta Digital','Tabela de preço aberta, pacotes por tipo de negócio (clínicas, salões, farmácias, aluguel por temporada).'],['Oarc Digital','Conteúdo educativo, gestão a partir de €800/mês.'],['Bullshark','Agência de "tudo em um" (estratégia, tecnologia, IA). Anuncia na Meta.'],['Opteia','Agentes de IA por assinatura, €149–249/mês.'],['Brainy Builds','IA e automação sob medida, a partir de €2.500.'],['Solveita','Entrada barata: PPC a €197/mês.']];
+document.getElementById('comp').innerHTML=comp.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+
+const steps=[['Teste de leilão','€300 em 2 semanas numa conta própria segmentada em Malta para medir CPM e custo por mensagem reais.'],['Primeiros 3 clientes','Academias e clínicas de estética, começando por donos brasileiros e expatriados, com preço de entrada.'],['Casos em inglês','Transformar os resultados em casos com número completo e publicar como conteúdo (o espaço está vazio).'],['Pacote completo','Subir o ticket com tráfego + agente de IA no WhatsApp + landing page, cobrado em euro.']];
+document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<div><h3>${t}</h3><p class="small" style="margin:0">${d}</p></div>`).join('');
+
+const src=[
+ ['Stephen Ellul / Growth Bully: quanto custa Facebook Ads em Malta (2026)','https://www.stephenellul.co/insights/how-much-do-facebook-ads-cost-malta-guide'],
+ ['Stephen Ellul: preço de agência em Malta (2026)','https://www.stephenellul.co/insights/marketing-agency-pricing-malta-2026'],
+ ['Stephen Ellul: custos de marketing em Malta (2026)','https://www.stephenellul.co/insights/marketing-costs-malta-2026'],
+ ['Stephen Ellul: como escolher agência em Malta','https://www.stephenellul.co/insights/how-to-choose-marketing-agency-malta-411b6'],
+ ['The Growth Bully: casos de Facebook Ads em Malta','https://thegrowthbully.com/facebook-ads-agency-malta'],
+ ['Oarc Digital: Facebook e Google Ads em Malta (2026)','https://oarcdigital.com/blog/paid-advertising-malta'],
+ ['Oarc Digital: como escolher agência em Malta','https://oarcdigital.com/blog/marketing-agency-malta'],
+ ['Malta Digital: tabela de preços','https://malta-digital.com/pricing/'],
+ ['Aces Ads: serviços','https://acesads.com/our-services/'],
+ ['Solveita: PPC Malta','https://solveita.com/digital-marketing/ppc'],
+ ['Opteia: agentes de IA em Malta','https://opteia.com/blog/ai-agents-malta-guide'],
+ ['Brainy Builds: IA e automação','https://brainybuilds.com/services/ai-ml-solutions'],
+ ['Clutch: web designers em Malta','https://clutch.co/mt/web-designers'],
+ ['Twine: freelancers de social media em Malta','https://www.twine.net/find/social-media-freelancers/mt'],
+ ['Statista: publicidade em redes sociais em Malta','https://statista.com/outlook/amo/advertising/social-media-advertising/malta'],
+ ['MaltaToday: setores que mais crescem','https://www.maltatoday.com.mt/business/business_comment/119343/the_fastestgrowing_industries_in_malta_'],
+ ['KPMG: iGaming em Malta','https://kpmg.com/mt/en/industries/gaming/igaming.html'],
+ ['Rozie: guia de academias em Malta 2026','https://rozie.app/best-gyms-fitness-in-malta-2026-the-expats-honest-guide'],
+ ['Malta Independent: programa de academia para jovens','https://www.independent.com.mt/articles/2025-05-04/local-news/Six-month-gym-membership-scheme-for-youths-launched-6736269843'],
+ ['MaltaToday: salário mínimo 2025','https://maltatoday.com.mt/news/national/133665/minimum_wage_lithuania_and_croatia_surpass_malta_in_2025'],
+ ['Trading Economics: salários em Malta','https://tradingeconomics.com/malta/wages'],
+ ['WordStream: benchmarks de Facebook Ads','https://www.wordstream.com/blog/facebook-ads-benchmarks-2025'],
+ ['Gupta Media: custo de anúncios em redes sociais','https://www.guptamedia.com/social-media-ads-cost'],
+ ['Collabstr: influenciadores em Malta','https://collabstr.com/top-influencers/in/malta'],
+ ['Modash: TikTokers em Malta','https://www.modash.io/find-influencers/tiktok/malta'],
+ ['Biblioteca de Anúncios da Meta (Malta, ativos)','https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MT&q=malta&search_type=keyword_unordered&media_type=all']
+];
+document.getElementById('src').innerHTML=src.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
